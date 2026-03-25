@@ -1,0 +1,38 @@
+// Documentation at https://www.sublimetext.com/docs/color_schemes.html
+{
+	"variables":
+	{
+	},
+	"globals":
+	{
+
+	},
+	"rules":
+	[
+		{
+			"name": "Number",
+			"scope": "constant.numeric",
+			"foreground": "#dbbbf2"
+		},
+		{
+			"name": "Library class/type",
+			"scope": "support.type, support.class, source.go storage.type",
+			"foreground": "#9ee1f7"
+		},
+		{
+			"name": "c++ basic type",
+			"scope": "storage.type.c",
+			"foreground": "#9ee1f7"
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"foreground": "#ffad66"
+		},
+		{
+			"name": "Entity name",
+			"scope": "entity.name, source.js meta.function-call.constructor variable.type",
+			"foreground": "#9ee1f7"
+		},
+	]
+}

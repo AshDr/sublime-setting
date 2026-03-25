@@ -1,0 +1,16 @@
+{
+	"ignored_packages":
+	[
+		"Vintage",
+	],
+	"theme": "ayu-mirage.sublime-theme",
+	"color_scheme": "Packages/ayu/ayu-mirage.sublime-color-scheme",
+	"font_size":15,
+	"font_face": "CodeNewRoman Nerd Font",
+	"scroll_context_lines":15,
+	"env": {
+    "PATH": "/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/Applications/Wireshark.app/Contents/MacOS:/Applications/VMware Fusion.app/Contents/Public:/usr/local/share/dotnet:~/.dotnet/tools:/Users/chenhao/.cargo/bin:/Users/chenhao/.local/bin:$PATH",
+	},
+	"index_files": true,
+	"tab_size":2,
+}
